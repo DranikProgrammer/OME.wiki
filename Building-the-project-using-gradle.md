@@ -4,4 +4,5 @@ Use _lwjgl3:build_ for assembling the jar.
 
 `./gradlew lwjgl3:run`
 
-This would be the command for linux computers
+This would be the command for running it on linux.
+
